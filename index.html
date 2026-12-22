@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.gstatic.com https://apis.google.com; connect-src https://*.googleapis.com https://www.gstatic.com; frame-src https://mti-integral-ask.firebaseapp.com; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>שואלים את אינטגרל</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="gate" id="login" hidden>
+  <h1>שואלים את אינטגרל</h1>
+  <p class="muted">כניסה לעובדי MTI שאושרו בלבד</p>
+  <button class="main" id="enter">כניסה עם Google</button>
+  <p class="error" id="problem" role="alert"></p>
+</main>
+
+<div class="chat" id="chat" hidden>
+  <header>
+    <h1>שואלים את אינטגרל</h1>
+    <span class="muted" id="who"></span>
+    <span class="space"></span>
+    <button id="new">שיחה חדשה</button>
+    <button id="out">יציאה</button>
+  </header>
+  <p class="banner" id="offline" role="status" hidden>המחשב במשרד לא מחובר כרגע, ולכן אין מי שיענה. בדקו שהוא דלוק.</p>
+  <main id="messages" aria-live="polite">
+    <section id="welcome">
+      <p>אפשר לשאול על מלאי, לקוחות, יתרות, הזמנות, חשבוניות, מכירות, חובות וקבלות. למשל:</p>
+      <div class="examples">
+        <button>כמה מכר כל סוכן החודש?</button>
+        <button>מי עשרת הלקוחות עם החוב הגדול ביותר בפיגור?</button>
+        <button>אילו הזמנות נכנסו היום?</button>
+        <button>אילו אמבטיות 160X70 יש במלאי?</button>
+      </div>
+    </section>
+  </main>
+  <footer class="ask">
+    <form id="form">
+      <textarea id="question" rows="1" maxlength="2000" placeholder="מה תרצו לדעת?" aria-label="השאלה שלכם"></textarea>
+      <button class="main" id="send">שליחה</button>
+    </form>
+    <p class="muted">קריאה בלבד, שום דבר לא משתנה באינטגרל. השאלות והתשובות נשמרות ביומן במשרד. לפני החלטה חשובה כדאי לבדוק את הנתון באינטגרל.</p>
+  </footer>
+</div>
+<noscript>צריך להפעיל JavaScript כדי להשתמש באתר.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
